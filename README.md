@@ -1,0 +1,1 @@
+Árvore binária de decisão que acerta o animal que você está pensando, podendo adicionar perguntas e animais caso erre.
